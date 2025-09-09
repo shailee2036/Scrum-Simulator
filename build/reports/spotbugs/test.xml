@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<BugCollection version="4.8.0" sequence="0" timestamp="1740693112944" analysisTimestamp="1740693112968" release="0.1">
+  <Project projectName="group-18 (spotbugsTest)">
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/impl/ScrumRoleFactoryTest.class</Jar>
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/impl/UserStoryTest.class</Jar>
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/ui/panels/DemoPaneTest.class</Jar>
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/ui/panels/SimulationPaneTest.class</Jar>
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/core/ScrumRoleTest.class</Jar>
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/core/UserTest.class</Jar>
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/state/SimulationStateTest.class</Jar>
+    <Jar>/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/state/UserStoryStateTest.class</Jar>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/group-18/build/classes/java/main</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/group-18/build/resources/main</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/org.json/json/20230618/1ae16df7d556d02713e241086f878399e99260d6/json-20230618.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/com.formdev/flatlaf/3.2.5/a180d2525801750f8be57a1fae71181593c9bb36/flatlaf-3.2.5.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-annotations/2.12.5/52d929d5bb21d0186fe24c09624cc3ee4bafc3b3/jackson-annotations-2.12.5.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.12.5/725e364cc71b80e60fa450bd06d75cdea7fb2d59/jackson-core-2.12.5.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.12.5/b064cf057f23d3d35390328c5030847efeffedde/jackson-databind-2.12.5.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.13.0/b7263237aa89c1f99b327197c41d0669707a462e/commons-lang3-3.13.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/org.junit.platform/junit-platform-commons/1.7.0/84e309fbf21d857aac079a3c1fffd84284e1114d/junit-platform-commons-1.7.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/org.junit.jupiter/junit-jupiter-api/5.7.0/b25f3815c4c1860a73041e733a14a0379d00c4d5/junit-jupiter-api-5.7.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/org.apiguardian/apiguardian-api/1.1.0/fc9dff4bb36d627bdc553de77e1f17efd790876c/apiguardian-api-1.1.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/Users/pavankalyanlingutla/.gradle/caches/modules-2/files-2.1/org.opentest4j/opentest4j/1.2.0/28c11eb91f9b6d8e200631d46e20a7f407f2a046/opentest4j-1.2.0.jar</AuxClasspathEntry>
+    <SrcDir>/Users/pavankalyanlingutla/group-18/src/test/resources</SrcDir>
+    <SrcDir>/Users/pavankalyanlingutla/group-18/src/test/java</SrcDir>
+    <Plugin id="com.h3xstream.findsecbugs" enabled="true"/>
+  </Project>
+  <Errors errors="0" missingClasses="2">
+    <MissingClass>execute</MissingClass>
+    <MissingClass>makeConcatWithConstants</MissingClass>
+  </Errors>
+  <FindBugsSummary timestamp="Thu, 27 Feb 2025 14:51:52 -0700" total_classes="8" referenced_classes="57" total_bugs="0" total_size="206" num_packages="4" java_version="21.0.6" vm_version="21.0.6+7-LTS" cpu_seconds="2.89" clock_seconds="1.32" peak_mbytes="244.39" alloc_mbytes="512.00" gc_seconds="0.02">
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/core/ScrumRoleTest.java" bugCount="0" size="39"/>
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/core/UserTest.java" bugCount="0" size="30"/>
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/impl/ScrumRoleFactoryTest.java" bugCount="0" size="24"/>
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/impl/UserStoryTest.java" bugCount="0" size="27"/>
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/state/SimulationStateTest.java" bugCount="0" size="21"/>
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/state/UserStoryStateTest.java" bugCount="0" size="45"/>
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/ui/panels/DemoPaneTest.java" bugCount="0" size="10"/>
+    <FileStats path="com/groupesan/project/java/scrumsimulator/mainpackage/ui/panels/SimulationPaneTest.java" bugCount="0" size="10"/>
+    <PackageStats package="com.groupesan.project.java.scrumsimulator.mainpackage.core" total_bugs="0" total_types="2" total_size="69">
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.core.ScrumRoleTest" sourceFile="ScrumRoleTest.java" interface="false" size="39" bugs="0"/>
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.core.UserTest" sourceFile="UserTest.java" interface="false" size="30" bugs="0"/>
+    </PackageStats>
+    <PackageStats package="com.groupesan.project.java.scrumsimulator.mainpackage.impl" total_bugs="0" total_types="2" total_size="51">
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.impl.ScrumRoleFactoryTest" sourceFile="ScrumRoleFactoryTest.java" interface="false" size="24" bugs="0"/>
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.impl.UserStoryTest" sourceFile="UserStoryTest.java" interface="false" size="27" bugs="0"/>
+    </PackageStats>
+    <PackageStats package="com.groupesan.project.java.scrumsimulator.mainpackage.state" total_bugs="0" total_types="2" total_size="66">
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.state.SimulationStateTest" sourceFile="SimulationStateTest.java" interface="false" size="21" bugs="0"/>
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.state.UserStoryStateTest" sourceFile="UserStoryStateTest.java" interface="false" size="45" bugs="0"/>
+    </PackageStats>
+    <PackageStats package="com.groupesan.project.java.scrumsimulator.mainpackage.ui.panels" total_bugs="0" total_types="2" total_size="20">
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.ui.panels.DemoPaneTest" sourceFile="DemoPaneTest.java" interface="false" size="10" bugs="0"/>
+      <ClassStats class="com.groupesan.project.java.scrumsimulator.mainpackage.ui.panels.SimulationPaneTest" sourceFile="SimulationPaneTest.java" interface="false" size="10" bugs="0"/>
+    </PackageStats>
+    <FindBugsProfile>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.ClassInfoAnalysisEngine" totalMilliseconds="262" invocations="580" avgMicrosecondsPerInvocation="451" maxMicrosecondsPerInvocation="11179" standardDeviationMicrosecondsPerInvocation="1145"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.ClassDataAnalysisEngine" totalMilliseconds="86" invocations="584" avgMicrosecondsPerInvocation="148" maxMicrosecondsPerInvocation="5233" standardDeviationMicrosecondsPerInvocation="316"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FieldItemSummary" totalMilliseconds="74" invocations="57" avgMicrosecondsPerInvocation="1315" maxMicrosecondsPerInvocation="20580" standardDeviationMicrosecondsPerInvocation="3327"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FindNoSideEffectMethods" totalMilliseconds="48" invocations="57" avgMicrosecondsPerInvocation="843" maxMicrosecondsPerInvocation="7176" standardDeviationMicrosecondsPerInvocation="1532"/>
+      <ClassProfile name="edu.umd.cs.findbugs.util.TopologicalSort" totalMilliseconds="38" invocations="538" avgMicrosecondsPerInvocation="70" maxMicrosecondsPerInvocation="11725" standardDeviationMicrosecondsPerInvocation="515"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.NoteDirectlyRelevantTypeQualifiers" totalMilliseconds="30" invocations="57" avgMicrosecondsPerInvocation="541" maxMicrosecondsPerInvocation="10613" standardDeviationMicrosecondsPerInvocation="1508"/>
+      <ClassProfile name="edu.umd.cs.findbugs.OpcodeStack$JumpInfoFactory" totalMilliseconds="28" invocations="164" avgMicrosecondsPerInvocation="175" maxMicrosecondsPerInvocation="1819" standardDeviationMicrosecondsPerInvocation="318"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.JavaClassAnalysisEngine" totalMilliseconds="23" invocations="100" avgMicrosecondsPerInvocation="233" maxMicrosecondsPerInvocation="6261" standardDeviationMicrosecondsPerInvocation="711"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.EqualsOperandShouldHaveClassCompatibleWithThis" totalMilliseconds="15" invocations="57" avgMicrosecondsPerInvocation="276" maxMicrosecondsPerInvocation="11769" standardDeviationMicrosecondsPerInvocation="1543"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.MethodGenFactory" totalMilliseconds="15" invocations="54" avgMicrosecondsPerInvocation="286" maxMicrosecondsPerInvocation="11705" standardDeviationMicrosecondsPerInvocation="1573"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.TypeDataflowFactory" totalMilliseconds="14" invocations="56" avgMicrosecondsPerInvocation="254" maxMicrosecondsPerInvocation="7039" standardDeviationMicrosecondsPerInvocation="922"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.BuildObligationPolicyDatabase" totalMilliseconds="13" invocations="57" avgMicrosecondsPerInvocation="242" maxMicrosecondsPerInvocation="3194" standardDeviationMicrosecondsPerInvocation="506"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.OverridingEqualsNotSymmetrical" totalMilliseconds="13" invocations="57" avgMicrosecondsPerInvocation="235" maxMicrosecondsPerInvocation="5806" standardDeviationMicrosecondsPerInvocation="787"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.DontReusePublicIdentifiers" totalMilliseconds="13" invocations="8" avgMicrosecondsPerInvocation="1652" maxMicrosecondsPerInvocation="12910" standardDeviationMicrosecondsPerInvocation="4255"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.CFGFactory" totalMilliseconds="12" invocations="54" avgMicrosecondsPerInvocation="230" maxMicrosecondsPerInvocation="5663" standardDeviationMicrosecondsPerInvocation="758"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.CalledMethods" totalMilliseconds="12" invocations="57" avgMicrosecondsPerInvocation="218" maxMicrosecondsPerInvocation="2116" standardDeviationMicrosecondsPerInvocation="426"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FunctionsThatMightBeMistakenForProcedures" totalMilliseconds="12" invocations="57" avgMicrosecondsPerInvocation="213" maxMicrosecondsPerInvocation="2556" standardDeviationMicrosecondsPerInvocation="432"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.IsNullValueDataflowFactory" totalMilliseconds="11" invocations="54" avgMicrosecondsPerInvocation="214" maxMicrosecondsPerInvocation="2994" standardDeviationMicrosecondsPerInvocation="398"/>
+    </FindBugsProfile>
+  </FindBugsSummary>
+  <ClassFeatures></ClassFeatures>
+  <History></History>
+</BugCollection>

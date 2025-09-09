@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.groupesan.project.java.scrumsimulator.mainpackage.core.ScrumRoleTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-02-27T21:51:52" hostname="Pavans-MacBook-Pro.local" time="0.037">
+  <properties/>
+  <testcase name="testRoleRegistered()" classname="com.groupesan.project.java.scrumsimulator.mainpackage.core.ScrumRoleTest" time="0.02"/>
+  <testcase name="testToString()" classname="com.groupesan.project.java.scrumsimulator.mainpackage.core.ScrumRoleTest" time="0.008"/>
+  <testcase name="testRoleUnregistered1()" classname="com.groupesan.project.java.scrumsimulator.mainpackage.core.ScrumRoleTest" time="0.002"/>
+  <testcase name="testRoleUnregistered2()" classname="com.groupesan.project.java.scrumsimulator.mainpackage.core.ScrumRoleTest" time="0.001"/>
+  <testcase name="testEquals()" classname="com.groupesan.project.java.scrumsimulator.mainpackage.core.ScrumRoleTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

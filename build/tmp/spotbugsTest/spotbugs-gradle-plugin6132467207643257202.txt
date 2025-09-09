@@ -1,0 +1,8 @@
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/impl/ScrumRoleFactoryTest.class
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/impl/UserStoryTest.class
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/ui/panels/DemoPaneTest.class
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/ui/panels/SimulationPaneTest.class
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/core/ScrumRoleTest.class
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/core/UserTest.class
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/state/SimulationStateTest.class
+/Users/pavankalyanlingutla/group-18/build/classes/java/test/com/groupesan/project/java/scrumsimulator/mainpackage/state/UserStoryStateTest.class
